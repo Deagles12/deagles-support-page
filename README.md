@@ -1,13 +1,11 @@
 # Deagles / Support
 
-Bilingual static support page for DayZ mods. No dependencies or build step.
+A small bilingual support page for an independent DayZ mod developer. It is plain HTML, CSS, and JavaScript: no build step, dependencies, analytics, or external fonts.
 
-## Cloudflare Pages
+## Publish
 
-- Production branch: `main`
-- Framework preset: `None`
-- Build command: `mkdir -p dist && cp index.html dist/`
-- Build output directory: `dist`
-- Root directory: leave empty.
+Publish this directory as the site root. Cloudflare Pages can use the `None` framework preset, an empty build command, and `.` as the output directory.
 
-Edit `index.html` to update donation and contact links.
+## Links and language
+
+Update the donation, Discord, and GitHub URLs in `index.html`. The EN / UA switch remembers the visitor's choice in local storage. Donations are voluntary; the page does not present unverified payment options.
