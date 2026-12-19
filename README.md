@@ -9,3 +9,7 @@ Publish this directory as the site root. Cloudflare Pages can use the `None` fra
 ## Links and language
 
 Update the donation, Discord, and GitHub URLs in `index.html`. The EN / UA switch remembers the visitor's choice in local storage. Donations are voluntary; the page does not present unverified payment options.
+
+## License
+
+Original site source code is available under the [MITNC-1.0 License](LICENSE). Images, third-party services, and their marks are not included in this grant.
